@@ -54,7 +54,7 @@ REQUIRED_PACKAGES = [
     'numpy >= 1.13.3',
     'six >= 1.10.0',
     'protobuf >= 3.6.0',
-    'setuptools <= 39.1.0',
+    'setuptools <= 80.7.1',
     'tensorboard >= 1.10.0, < 1.11.0',
     'termcolor >= 1.1.0',
 ]
